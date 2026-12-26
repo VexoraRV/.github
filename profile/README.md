@@ -15,5 +15,3 @@ Work in progress. Public work will be listed here.
 ### Contact
 
 [@yehia2000000](https://github.com/yehia2000000)
-
-<sub>RISC-V is a registered trademark of RISC-V International. VexoraRV is not affiliated with RISC-V International.</sub>
